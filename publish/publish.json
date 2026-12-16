@@ -2,7 +2,8 @@
   "mod_id": "tradewind_pike_and_shot",
   "display_name": "Pike and Shot Kit",
   "slug": "pike-and-shot-kit",
-  "summary": "Landsknecht and pike-and-shot gear for Curios slots: powder flask, bandolier, pouches, sashes in 16 colours, plus grenades and a signal pistol.",
+  "summary": "The small things a mercenary soldier of 1500 carried: powder flask, bandolier, pouches, sashes in 16 colours, grenades and a signal pistol. Worn so they show on your character.",
+  "tagline": "Landsknecht gear: flasks, bandoliers, sashes, signal pistols",
   "license_id": "MIT",
   "version_from": "gradle.properties",
   "jar": "build/libs/pikeshot_kit-neoforge-1.21.1-{version}.jar",
@@ -31,7 +32,23 @@
     "icon": "publish/icon.png",
     "banner": "publish/banner.png"
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "file": "pikeshot-kit-01-full-kit-lineup.png",
+      "title": "The full kit",
+      "description": "Nine loadouts on armour stands: sashes in different colours, sword belts, bandoliers, powder flasks, pouches and purses."
+    },
+    {
+      "file": "pikeshot-kit-02-worn-in-the-snow.png",
+      "title": "Worn in the field",
+      "description": "An officer's red sash, bandolier, sword belt and pouches, with two more soldiers beside him."
+    },
+    {
+      "file": "pikeshot-kit-03-detail-sash-and-belt.png",
+      "title": "Close up",
+      "description": "A blue sash over the shoulder, sword belt and shot pouch."
+    }
+  ],
   "export": {
     "exclude": [
       "build/**",
@@ -41,5 +58,9 @@
       "publish/RELEASE.md"
     ],
     "jar_exclude": []
+  },
+  "curseforge": {
+    "project_id": 1878880,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pike-and-shot-kit"
   }
 }

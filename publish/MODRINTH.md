@@ -18,18 +18,21 @@ Field values for the project and version forms (the upload script reads `publish
 
 Dress for the battlefield of 1500.
 
-**Pike and Shot Kit** adds the small things a mercenary soldier of 1470-1530 carried, worn in Curios slots so they show on your character without taking an armour slot. It also adds a handful of simple ordnance items for the fight itself.
+**Pike and Shot Kit** adds the small things a mercenary soldier carried around 1500: a powder flask at the hip, a bandolier of twelve apostles across the chest, a shot pouch, a sword belt. Wear them and they show on your character, without using up an armour slot. A few simple field items round it out for the fight itself.
 
-## Features
-- **Worn gear.** Powder flask, bandolier of twelve apostles, shot pouch, purse, leather belt and a sword belt with frog.
-- **Officer's sash in 16 colours.**
-- **Ordnance.** Hand grenade, fire pot and smoke pot for the field, and a signal pistol with signal stars.
-- **Crafted, not rolled.** Every item has a recipe.
+<!-- gallery -->
+
+## What it adds
+- **Gear that shows.** Powder flask, bandolier, shot pouch, purse, leather belt and a sword belt with frog.
+- **Officer's sash in 16 colours,** so a company can tell its own.
+- **Field ordnance.** A hand grenade, a fire pot and a smoke pot, plus a signal pistol and signal stars.
+- **Crafted, not found.** Every item has a recipe.
+
+## Getting started
+Craft the pieces from the recipe book and equip them in the Curios slots. It works well beside any gun or soldier mod, but needs none.
+
+## Works with
+- **Curios API:** the slots the gear is worn in.
 
 ## Requirements
-- Minecraft 1.21.1, NeoForge
-- [Curios API](https://modrinth.com/mod/curios)
-- Install on both client and server.
-
-## Good to know
-- Works well beside any gun or soldier mod, but needs none.
+Minecraft 1.21.1 and NeoForge, plus [Curios API](https://modrinth.com/mod/curios). Install on both the client and the server.
