@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "medieval_boomsticks:round_ball",
+      "required": false
+    },
+    {
+      "id": "musketmod:cartridge",
+      "required": false
+    }
+  ]
+}

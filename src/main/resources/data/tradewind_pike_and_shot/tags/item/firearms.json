@@ -1,0 +1,72 @@
+{
+  "values": [
+    {
+      "id": "medieval_boomsticks:arquebus",
+      "required": false
+    },
+    {
+      "id": "medieval_boomsticks:handgonne",
+      "required": false
+    },
+    {
+      "id": "medieval_boomsticks:spikedhandgonne",
+      "required": false
+    },
+    {
+      "id": "musketmod:musket",
+      "required": false
+    },
+    {
+      "id": "musketmod:musket_with_bayonet",
+      "required": false
+    },
+    {
+      "id": "musketmod:musket_with_scope",
+      "required": false
+    },
+    {
+      "id": "musketmod:blunderbuss",
+      "required": false
+    },
+    {
+      "id": "musketmod:pistol",
+      "required": false
+    },
+    {
+      "id": "pirates_n_ships:pistol",
+      "required": false
+    },
+    {
+      "id": "pirates_n_ships:musket",
+      "required": false
+    },
+    {
+      "id": "thirtyyearswar:baroque_matchlock_musket",
+      "required": false
+    },
+    {
+      "id": "thirtyyearswar:baroque_wheellock_pistol",
+      "required": false
+    },
+    {
+      "id": "irons_artifice:flintlock",
+      "required": false
+    },
+    {
+      "id": "irons_artifice:musket",
+      "required": false
+    },
+    {
+      "id": "irons_artifice:arquebus",
+      "required": false
+    },
+    {
+      "id": "irons_artifice:blunderbuss",
+      "required": false
+    },
+    {
+      "id": "siegeworks:arquebus",
+      "required": false
+    }
+  ]
+}

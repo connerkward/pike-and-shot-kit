@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tradewind_pike_and_shot:item/shot_pouch"
+  }
+}

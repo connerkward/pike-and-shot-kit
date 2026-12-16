@@ -1,0 +1,45 @@
+{
+  "mod_id": "tradewind_pike_and_shot",
+  "display_name": "Pike and Shot Kit",
+  "slug": "pike-and-shot-kit",
+  "summary": "Landsknecht and pike-and-shot gear for Curios slots: powder flask, bandolier, pouches, sashes in 16 colours, plus grenades and a signal pistol.",
+  "license_id": "MIT",
+  "version_from": "gradle.properties",
+  "jar": "build/libs/pikeshot_kit-neoforge-1.21.1-{version}.jar",
+  "client_side": "required",
+  "server_side": "required",
+  "modrinth_categories": [
+    "equipment"
+  ],
+  "curseforge_categories": [],
+  "dependencies": [
+    {
+      "name": "Curios API",
+      "modrinth": "curios",
+      "curseforge": "curios",
+      "type": "required"
+    }
+  ],
+  "links": {
+    "source": "https://github.com/connerkward/pike-and-shot-kit",
+    "issues": "https://github.com/connerkward/pike-and-shot-kit/issues"
+  },
+  "listing": {
+    "modrinth": "publish/MODRINTH.md",
+    "curseforge": "publish/CURSEFORGE.md",
+    "changelog": "publish/CHANGELOG.md",
+    "icon": "publish/icon.png",
+    "banner": "publish/banner.png"
+  },
+  "gallery": [],
+  "export": {
+    "exclude": [
+      "build/**",
+      "run/**",
+      ".gradle/**",
+      "libs/**",
+      "publish/RELEASE.md"
+    ],
+    "jar_exclude": []
+  }
+}

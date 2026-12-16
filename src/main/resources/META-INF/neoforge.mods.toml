@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "tradewind_pike_and_shot"
+version = "${version}"
+displayName = "Pike and Shot Kit"
+authors = "connerkward"
+description = '''
+Landsknecht and pike-and-shot accessories (1470-1530) worn in Curios slots: powder flask, bandolier of twelve apostles,
+shot pouch, purse, leather belt, sword belt with frog, and the officer's sash in 16 colours. Also the ordnance: hand
+grenade, fire pot, smoke pot, and the signal pistol with its signal stars.
+'''
+
+[[dependencies.tradewind_pike_and_shot]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tradewind_pike_and_shot]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tradewind_pike_and_shot]]
+modId = "curios"
+type = "required"
+versionRange = "[9.6.0,)"
+ordering = "AFTER"
+side = "BOTH"

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "tag": "tradewind_pike_and_shot:sashes"
+    },
+    {
+      "item": "minecraft:light_blue_dye"
+    }
+  ],
+  "result": {
+    "id": "tradewind_pike_and_shot:light_blue_sash",
+    "count": 1
+  },
+  "group": "sash_dye"
+}

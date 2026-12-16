@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " T ",
+    "CGC",
+    " F "
+  ],
+  "key": {
+    "T": {
+      "item": "minecraft:string"
+    },
+    "C": {
+      "item": "minecraft:clay_ball"
+    },
+    "G": {
+      "item": "minecraft:gunpowder"
+    },
+    "F": {
+      "item": "minecraft:fern"
+    }
+  },
+  "result": {
+    "id": "tradewind_pike_and_shot:smoke_pot",
+    "count": 1
+  }
+}
